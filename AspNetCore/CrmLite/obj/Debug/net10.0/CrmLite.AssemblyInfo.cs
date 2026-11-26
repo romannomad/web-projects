@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CrmLite")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9fbdf434cd000634b853be708deb39082359c309")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8adeeb1f0fd31088bba5fea7a7e67c2dfa441f17")]
 [assembly: System.Reflection.AssemblyProductAttribute("CrmLite")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CrmLite")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

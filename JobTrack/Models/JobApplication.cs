@@ -1,4 +1,6 @@
-﻿namespace JobTrack.Models
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace JobTrack.Models
 {
     public class JobApplication
     {

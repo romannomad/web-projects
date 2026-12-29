@@ -9,5 +9,8 @@ namespace JobTrack.Models
         [Required]
         [StringLength(100)]
         public string Company { get; set; } = string.Empty;
+
+        [Required]
+        [StringLength(100)]
     }
 }

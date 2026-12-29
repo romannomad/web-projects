@@ -20,5 +20,7 @@ namespace JobTrack.Models
         public DateTime DateApplied { get; set; } = DateTime.Today;
 
         public ApplicationStatus Status { get; set; } = ApplicationStatus.Applied;
+
+        [StringLength(2000)]
     }
 }

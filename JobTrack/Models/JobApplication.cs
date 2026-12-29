@@ -22,5 +22,6 @@ namespace JobTrack.Models
         public ApplicationStatus Status { get; set; } = ApplicationStatus.Applied;
 
         [StringLength(2000)]
+        public string? Notes { get; set; }
     }
 }

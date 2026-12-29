@@ -15,5 +15,6 @@ namespace JobTrack.Models
         public string Position { get; set; } = string.Empty;
 
         [StringLength(100)]
+        public string? Location { get; set; }
     }
 }

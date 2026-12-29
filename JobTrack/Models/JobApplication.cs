@@ -12,7 +12,8 @@ namespace JobTrack.Models
 
         [Required]
         [StringLength(100)]
-
         public string Position { get; set; } = string.Empty;
+
+        [StringLength(100)]
     }
 }

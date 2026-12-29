@@ -24,4 +24,12 @@ namespace JobTrack.Models
         [StringLength(2000)]
         public string? Notes { get; set; }
     }
+
+    public enum ApplicationStatus
+    {
+        Applied,
+        Interview,
+        Rejected,
+        Offer
+    }
 }

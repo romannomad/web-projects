@@ -18,5 +18,7 @@ namespace JobTrack.Models
         public string? Location { get; set; }
 
         public DateTime DateApplied { get; set; } = DateTime.Today;
+
+        public ApplicationStatus Status { get; set; } = ApplicationStatus.Applied;
     }
 }

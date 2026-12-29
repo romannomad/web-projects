@@ -7,5 +7,6 @@ namespace JobTrack.Models
         public int Id { get; set; }
 
         [Required]
+        [StringLength(100)]
     }
 }

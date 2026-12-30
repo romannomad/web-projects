@@ -2,7 +2,7 @@
 
 namespace JobTrack.Models
 {
-    public class ApplicationDbContext
+    public class ApplicationDbContext : DbContext
     {
 
     }

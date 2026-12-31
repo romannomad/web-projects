@@ -25,7 +25,11 @@ namespace JobTrack.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(JobApplication application)
         {
+            if (ModelState.IsValid)
+            {
+                _context.JobApplications.Add(application);
 
+            }
         }
 
 

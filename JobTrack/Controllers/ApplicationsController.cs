@@ -14,6 +14,7 @@ namespace JobTrack.Controllers
         }
 
         // Display the Add Application form
+        [HttpGet]
 
     }
 }

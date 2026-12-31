@@ -23,6 +23,10 @@ namespace JobTrack.Controllers
         // Save the application
         [HttpPost]
         [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Create(JobApplication application)
+        {
+
+        }
 
 
     }

@@ -33,8 +33,8 @@ namespace JobTrack.Controllers
                 return RedirectToAction("Index", "Home");
 
             }
+
+            return View(application);
         }
-
-
     }
 }

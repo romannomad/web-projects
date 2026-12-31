@@ -8,5 +8,10 @@ namespace JobTrack.Controllers
     {
         private readonly ApplicationDbContext _context;
 
+        public ApplicationsController(ApplicationDbContext context)
+        {
+            _context = context;
+        }
+
     }
 }

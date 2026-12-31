@@ -15,6 +15,10 @@ namespace JobTrack.Controllers
 
         // Display the Add Application form
         [HttpGet]
+        public IActionResult Create()
+        {
+            return View();
+        }
 
     }
 }

@@ -21,6 +21,8 @@ namespace JobTrack.Controllers
         }
 
         // Save the application
+        [HttpPost]
+
 
     }
 }

@@ -4,8 +4,8 @@ using Microsoft.EntityFrameworkCore;
 
 namespace JobTrack.Controllers
 {
-    public class Applications
-        {
+    public class ApplicationsController : Controller
+    {
             
-        }
+    }
 }

@@ -30,6 +30,8 @@ namespace JobTrack.Controllers
                 _context.JobApplications.Add(application);
                 await _context.SaveChangesAsync();
 
+                return RedirectToAction("Index", "Home");
+
             }
         }
 

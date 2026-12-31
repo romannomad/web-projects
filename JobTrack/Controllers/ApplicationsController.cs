@@ -13,5 +13,7 @@ namespace JobTrack.Controllers
             _context = context;
         }
 
+        // Display the Add Application form
+
     }
 }

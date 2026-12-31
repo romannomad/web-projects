@@ -6,6 +6,7 @@ namespace JobTrack.Controllers
 {
     public class ApplicationsController : Controller
     {
-            
+        private readonly ApplicationDbContext _context;
+
     }
 }

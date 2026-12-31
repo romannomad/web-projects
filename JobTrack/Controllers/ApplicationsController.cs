@@ -28,6 +28,7 @@ namespace JobTrack.Controllers
             if (ModelState.IsValid)
             {
                 _context.JobApplications.Add(application);
+                await _context.SaveChangesAsync();
 
             }
         }

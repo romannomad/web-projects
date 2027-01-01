@@ -18,6 +18,8 @@ namespace JobTrack.Controllers
             var applications = await _context.JobApplications
                 .OrderByDescending(a => a.DateApplied)
                 .ToListAsync();
+
+            return View(applications);
         }
 
         public IActionResult Privacy()

@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\C# Projects\\web-projects\\JobTrack\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{8387D072-0EE7-CEEA-6D18-8BE8FD8AF3FF}|JobTrack.csproj|d:\\c# projects\\web-projects\\jobtrack\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8387D072-0EE7-CEEA-6D18-8BE8FD8AF3FF}|JobTrack.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8387D072-0EE7-CEEA-6D18-8BE8FD8AF3FF}|JobTrack.csproj|d:\\c# projects\\web-projects\\jobtrack\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{8387D072-0EE7-CEEA-6D18-8BE8FD8AF3FF}|JobTrack.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -27,10 +31,6 @@
       "RelativeMoniker": "D:0:0:{8387D072-0EE7-CEEA-6D18-8BE8FD8AF3FF}|JobTrack.csproj|solutionrelative:models\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8387D072-0EE7-CEEA-6D18-8BE8FD8AF3FF}|JobTrack.csproj|d:\\c# projects\\web-projects\\jobtrack\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8387D072-0EE7-CEEA-6D18-8BE8FD8AF3FF}|JobTrack.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8387D072-0EE7-CEEA-6D18-8BE8FD8AF3FF}|JobTrack.csproj|d:\\c# projects\\web-projects\\jobtrack\\migrations\\20261231132731_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8387D072-0EE7-CEEA-6D18-8BE8FD8AF3FF}|JobTrack.csproj|solutionrelative:migrations\\20261231132731_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -46,21 +46,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\C# Projects\\web-projects\\JobTrack\\Views\\Applications\\Create.cshtml",
-              "RelativeDocumentMoniker": "Views\\Applications\\Create.cshtml",
-              "ToolTip": "D:\\C# Projects\\web-projects\\JobTrack\\Views\\Applications\\Create.cshtml",
-              "RelativeToolTip": "Views\\Applications\\Create.cshtml",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-31T18:01:04.935Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ApplicationsController.cs",
               "DocumentMoniker": "D:\\C# Projects\\web-projects\\JobTrack\\Controllers\\ApplicationsController.cs",
               "RelativeDocumentMoniker": "Controllers\\ApplicationsController.cs",
@@ -87,7 +73,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "D:\\C# Projects\\web-projects\\JobTrack\\Models\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "Models\\ApplicationDbContext.cs",
@@ -100,7 +86,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "JobApplication.cs",
               "DocumentMoniker": "D:\\C# Projects\\web-projects\\JobTrack\\Models\\JobApplication.cs",
               "RelativeDocumentMoniker": "Models\\JobApplication.cs",
@@ -113,7 +99,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\C# Projects\\web-projects\\JobTrack\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
@@ -127,20 +113,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "HomeController.cs",
               "DocumentMoniker": "D:\\C# Projects\\web-projects\\JobTrack\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
               "ToolTip": "D:\\C# Projects\\web-projects\\JobTrack\\Controllers\\HomeController.cs",
               "RelativeToolTip": "Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-28T15:47:38.14Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\C# Projects\\web-projects\\JobTrack\\Views\\Applications\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Applications\\Create.cshtml",
+              "ToolTip": "D:\\C# Projects\\web-projects\\JobTrack\\Views\\Applications\\Create.cshtml",
+              "RelativeToolTip": "Views\\Applications\\Create.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-31T18:01:04.935Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\C# Projects\\web-projects\\JobTrack\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",

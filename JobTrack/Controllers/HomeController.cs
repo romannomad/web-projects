@@ -1,6 +1,7 @@
 using JobTrack.Models;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
+using Microsoft.EntityFrameworkCore;
 
 namespace JobTrack.Controllers
 {

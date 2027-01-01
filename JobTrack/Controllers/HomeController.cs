@@ -15,7 +15,9 @@ namespace JobTrack.Controllers
         }
         public async Task<IActionResult> Index()
         {
-
+            var applications = await _context.JobApplications
+                .OrderByDescending(a => a.DateApplied)
+                .ToListAsync();
         }
 
         public IActionResult Privacy()

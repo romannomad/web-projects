@@ -7,6 +7,7 @@ namespace JobTrack.Controllers
 {
     public class HomeController : Controller
     {
+        private readonly ApplicationDbContext context;
         public IActionResult Index()
         {
             return View();

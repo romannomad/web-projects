@@ -42,7 +42,7 @@
             <div class="card shadow-sm border-0">
                 <div class="card-body">
                     <p class="text-muted mb-1">Interviews</p>
-                    <h2 class="fw-bold text-warning">0</h2>
+                    <h2 class="fw-bold text-warning">@Model.Count(a => a.Status == JobTrack.Models.ApplicationStatus.Interview)</h2>
                 </div>
             </div>
         </div>

@@ -33,7 +33,7 @@
             <div class="card shadow-sm border-0">
                 <div class="card-body">
                     <p class="text-muted mb-1">Applied</p>
-                    <h2 class="fw-bold text-primary">0</h2>
+                    <h2 class="fw-bold text-primary">@Model.Count(a => a.Status == JobTrack.Models.ApplicationStatus.Applied)</h2>
                 </div>
             </div>
         </div>
